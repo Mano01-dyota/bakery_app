@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "466986431168",
+    "project_id": "home-bake-600ee",
+    "storage_bucket": "home-bake-600ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466986431168:android:ac02a49c03ee73e01fb325",
+        "android_client_info": {
+          "package_name": "com.example.bakery_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "466986431168-jl3t9a3pearfnrh6sda0fmpbfvdeu7ph.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bakery_app",
+            "certificate_hash": "d1fe08cef59a79fa001040ad95dca7f723502cb5"
+          }
+        },
+        {
+          "client_id": "466986431168-rd7aciupi4cv7jl3pu3320o1rf889kr0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm-EhTiX5S2tCqQ4_gRlE8DDOUHJ9UsKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "466986431168-rd7aciupi4cv7jl3pu3320o1rf889kr0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "466986431168-h4aojsute48qm0pjl5i1nbdla3md9ju3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bakeryApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
